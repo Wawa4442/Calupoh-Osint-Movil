@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Palette -->
+    <color name="Dark_Amethyst">#10002B</color>
+    <color name="Amethyst">#240046</color>
+    <color name="Dark_Indigo">#3C096C</color>
+    <color name="Indigo">#5A189A</color>
+    <color name="Royal_Violet">#7B2CBF</color>
+    <color name="Purple">#9D4EDD</color>
+    <color name="Mauve_Magic">#C77DFF</color>
+    <color name="Mauve">#E0AAFF</color>
+
+</resources>
